@@ -1,5 +1,9 @@
 # ChatGPT Pro 怎么开通？先查可选档位，再确认订阅
 
+> **[okai66.com｜查看 Pro 100 / 200 / 500 充值价格](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=pro&utm_content=quote)**
+>
+> 第三方商业推广，非 OpenAI 官方。请核对档位和服务周期。不要分享密码、验证码或登录会话。
+
 [返回首页](../README.md)
 
 **动手前先确认一件事：你现在是不是已经有有效的 ChatGPT Plus？** 如果已有 Plus，不要去别的平台新买一份 Pro，请直接看[Plus 升级 Pro 指南](plus-to-pro.md)核对原订阅渠道和升档账单。如果你的免费账号在升级菜单中能选择 Pro，就可以直接开通，不必先买 Plus。
@@ -31,8 +35,6 @@
 **关于常见的“5x / 20x”疑问**：不少中文讨论仍会用“5x”“20x”去估算 Pro 额度。需要说明的是，官方当前对 Pro 100 / 200 / 500 的划分重点在每周用量与极速模式模型范围，**并不保证某个固定不变的 5x 或 20x 倍数**，请以 [关于 ChatGPT Pro 套餐档位](https://help.openai.com/zh-hans-cn/articles/9793128-about-chatgpt-pro-tiers) 和定价页的最新文字为准。
 
 **举个例子**：假设你需要处理大量研究资料，每周三左右就会用完 Plus 的用量，但平时并不在意是否开启极速模式，那么从 Pro 100 开始评估通常比直接跨到 Pro 500 更稳妥；反过来，如果不确定到底是不是用量瓶颈，先回看[Plus 与 Pro 区别](plus-vs-pro.md)往往更省钱。
-
-> **第三方商业推广**：[查看 OKAI66 第三方报价](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=pro&utm_content=quote)。这是本项目的推广链接，不是 OpenAI 官方渠道。请确认报价对应哪个 Pro 档位、服务多久、如何续费。商家报价不代表官方购买资格，不要向第三方提交密码、验证码或登录会话。
 
 ## 3. 只看到 Plus 或没有升级入口怎么办？
 

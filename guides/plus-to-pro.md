@@ -1,5 +1,9 @@
 # ChatGPT Plus 升级 Pro 要补差价吗？原订阅和续费日怎么看
 
+> **[okai66.com｜比较 Plus 和 Pro 套餐报价](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=plus-to-pro&utm_content=quote)**　·　[查询 OKAI66 原订单](https://okai66.com/order?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=plus-to-pro&utm_content=order_lookup)
+>
+> 第三方商业推广，非 OpenAI 官方。商家报价不是你今天升级的扣款金额。先核对原订阅，避免重复购买。
+
 [返回首页](../README.md)
 
 先查清原来的 Plus 是在哪个平台订的，再看升级确认页今天要付多少、原订阅剩余时间怎么处理，以及下次何时扣款。**只拿两档月费相减，无法确定你今天实际要付多少钱**。比如 Plus 与 Pro 100 的美国月费相差 80 美元，但这 80 美元是两个完整月份的标价差，不是你的升级账单。

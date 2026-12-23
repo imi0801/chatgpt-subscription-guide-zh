@@ -1,5 +1,9 @@
 # ChatGPT Plus 怎么开通？从选择套餐到确认订阅生效
 
+> **[okai66.com｜查看 ChatGPT Plus 充值价格](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=plus&utm_content=quote)**
+>
+> 第三方商业推广，非 OpenAI 官方。比较月费、服务周期和续费条件。不要分享密码、验证码或登录会话。
+
 [返回首页](../README.md)
 
 第一次开通 ChatGPT Plus，登录 [ChatGPT 网页版](https://chatgpt.com/)，点个人资料图标，选「升级套餐」，再选「获取 Plus」。付款前确认**登录账号、扣款渠道和结账总价**。如果此前已经付过钱但界面没变，请先到[付款失败与已扣款排查](payment-failed.md)核对原订单，不要再买一次。
@@ -23,8 +27,6 @@
 1. **账单渠道**：分清这次是网页端直接扣款，还是 App Store / Google Play 商店代收。以后改卡、取消续费、找发票收据都要回到同一渠道。
 2. **结账币种与实际总价**：Plus 的美国月度标价为 20 美元/月，但不同地区与商店可能采用本地货币结算并加收税费，本地化价格不一定等于美元按汇率直接换算。金额规则见[价格与实付核算指南](pricing.md)与 [多币种计费说明](https://help.openai.com/zh-hans-cn/articles/10421635-multicurrency-billing)。
 3. **按月自动续费与账单范围**：官方个人 Plus 套餐按月计费、默认自动续费，并不是买断，也不要把第三方商家“年卡”误当作官方年付方案。此外，ChatGPT 订阅与 OpenAI API 账单分开，Plus 不包含 API 用量。
-
-> **第三方商业推广**：[查看 OKAI66 第三方报价](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=plus&utm_content=quote)。这是本项目的推广链接，不是 OpenAI 官方渠道。比较前核对计费周期、续费和售后条件。第三方服务不改变官方地区限制，不要向商家提供密码、验证码或登录会话。
 
 ## 3. 成功后从哪里查看套餐、续费与取消？
 

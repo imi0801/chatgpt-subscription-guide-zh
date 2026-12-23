@@ -1,5 +1,9 @@
 # ChatGPT Plus 和 Pro 有什么区别？按使用频率和任务选套餐
 
+> **[okai66.com｜对比 Plus 和 Pro 充值费用](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=plus-vs-pro&utm_content=quote)**
+>
+> 第三方商业推广，非 OpenAI 官方。先按任务选档，再比较同一档位的月费。
+
 [返回首页](../README.md)
 
 如果免费版已经够用，就不用订阅。日常写作和整理资料经常被限额打断，可以先看 Plus。已经用上 Plus，仍频繁遇到用量限制，或者确实需要某个 Pro 功能，再比较 Pro 档位。**只是觉得回答慢，不要直接买 Pro 100，它不含极速模式。**

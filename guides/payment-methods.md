@@ -1,5 +1,9 @@
 # ChatGPT 订阅怎么付款？银行卡、支付宝和微信怎么核实
 
+> **[okai66.com｜查看支付宝、微信充值选项](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=payment-methods&utm_content=quote)**
+>
+> 第三方商业推广，非 OpenAI 官方。这是商家的付款方式，不代表 ChatGPT 官网支持，也不改变服务地区限制。
+
 [返回首页](../README.md)
 
 **先查所在地区和发卡地区，再看结账页。** 看到商家写“支付宝或微信可以付款”，只能说明该商家接受这种付款方式，不代表 ChatGPT 官网或应用商店也接受。

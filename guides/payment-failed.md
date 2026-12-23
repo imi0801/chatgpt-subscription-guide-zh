@@ -1,10 +1,16 @@
 # ChatGPT Plus 或 Pro 付款失败怎么办？先分清是否已扣款
 
+> **[okai66.com｜查询已付款的 OKAI66 订单](https://okai66.com/order?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=payment-failed&utm_content=order_lookup)**
+>
+> 第三方查单入口，非 OpenAI 官方。仅适用于在 OKAI66 下单的用户。官网、Apple 或 Google Play 订单请回原平台核对，别重复付款。
+
 [返回首页](../README.md)
 
 先查银行明细或应用商店订单，分清**未扣款、待处理、已入账**。一条扣款短信不足以判断交易是否完成。状态还没核实之前，不要连续重试，也不要换个平台再买一次。
 
 > 核对日期：2026-12-23。如果排查前还想确认自己所在的地区和支付条件是否满足要求，可先对照[支持地区与付款方式核对](payment-methods.md)。
+
+**如果是在 OKAI66 付款**，先用页首查询入口核对原单状态。保留订单号、金额与付款时间，有疑问联系原商家。不要在公开评论中粘贴订单截图、登录会话或验证码。
 
 ## 按交易状态找下一步
 

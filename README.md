@@ -1,5 +1,9 @@
 # ChatGPT 订阅指南：Plus 怎么开通，Pro 怎么选，已有 Plus 怎么升级？
 
+> **[okai66.com｜查看 ChatGPT Plus / Pro 充值价格](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=home&utm_content=quote)**　·　[查询 OKAI66 原订单](https://okai66.com/order?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=home&utm_content=order_lookup)
+>
+> 第三方商业推广，非 OpenAI 官方。商家支持支付宝、微信付款，具体费用以商家页面为准。
+
 第一次买，可以先看[开通 Plus](guides/plus.md) 或[直接开通 Pro](guides/pro.md)。已经有 Plus？先查原订阅，再看[升级 Pro 今天要付多少](guides/plus-to-pro.md)。
 
 **收到扣款提醒，账号却还是 Free？** 请先[核对原订单](guides/payment-failed.md)，不要换个平台再买一次。
@@ -66,4 +70,4 @@
 ## 官方来源与商业关系说明
 
 - **官方核对来源（2026-12-23）**：[ChatGPT 定价页](https://chatgpt.com/zh-Hans-CN/pricing/)、[什么是 ChatGPT Plus](https://help.openai.com/zh-hans-cn/articles/6950777-what-is-chatgpt-plus)、[关于 ChatGPT Pro 套餐档位](https://help.openai.com/zh-hans-cn/articles/9793128-about-chatgpt-pro-tiers)、[如何避免被重复收费](https://help.openai.com/zh-hans-cn/articles/20001043-how-do-i-avoid-being-charged-twice-if-i-subscribe-to-chatgpt-on-ios-android-and-the-web)、[OpenAI 账户共享政策](https://help.openai.com/zh-hans-cn/articles/10471989-openai-account-sharing-policy)。
-- **商业关系披露**：本仓库为独立整理的中文订阅指南，与 OpenAI 无官方隶属或代理关系。部分开通与价格说明页面包含第三方商家 OKAI66 的商业推广链接（已明确标注）。第三方报价不构成官方价格或履约承诺，也请勿向任何第三方提交账号密码、验证码或登录会话等敏感信息。
+- **商业关系披露**：本仓库为独立整理的中文订阅指南，与 OpenAI 无官方隶属或代理关系。页首 OKAI66 套餐链接属于第三方商业推广，查询入口仅用于该商家的原订单。第三方报价不构成官方价格或履约承诺，也请勿向任何第三方提交账号密码、验证码或登录会话等敏感信息。

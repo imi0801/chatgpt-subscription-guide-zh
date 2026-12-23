@@ -1,5 +1,9 @@
 # ChatGPT 订阅多少钱一个月？Plus、Pro 价格和实付金额怎么比
 
+> **[okai66.com｜查看 Plus / Pro 人民币报价](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=pricing&utm_content=quote)**
+>
+> 第三方商业推广，非 OpenAI 官方。比较同一档位、同一周期的总价，另核对开票费和续费条件。不要提交密码、验证码或登录会话。
+
 [返回首页](../README.md)
 
 按 OpenAI 官方美国月度标价，**ChatGPT Plus 为 20 美元/月，Pro 100、Pro 200、Pro 500 分别为 100、200、500 美元/月**，这 4 档目前均按月订阅。不过你结账时看到的实际金额，往往不等于美元标价直接乘以汇率，最终要以支付确认页显示的币种、本地化定价和税费为准。
@@ -31,8 +35,6 @@
 4. **网页端与应用商店渠道差异**：网页端、Apple App Store 和 Google Play 的定价币种与计税口径可能略有不同。
 
 **算一笔示例账**：假设确认页显示套餐 20 美元、税费 1.60 美元，应付总额就是 21.60 美元。如果页面写的是“已含税，总计 20 美元”，就不要再加一次税。这只是算例，不代表任何地区的实际税率。换算成人民币时，以支付渠道最终入账金额为准。
-
-> **第三方商业推广**：[查看 OKAI66 第三方报价](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=pricing&utm_content=quote)。这是本项目的推广链接，商家报价不是官方定价。比价时请选相同档位和服务周期，并核对手续费、续费与售后条款。第三方服务不改变官方地区限制，不要提交密码、验证码或登录会话。
 
 ## 3. 年付、续费日和发票收据去哪里看？
 
