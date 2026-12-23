@@ -16,11 +16,14 @@
 |---|---|
 | GPT 会员怎么买？网页和手机选哪个入口？ | [第一次开通 ChatGPT Plus](guides/plus.md) |
 | 能不能跳过 Plus，直接买 Pro？ | [Pro 开通步骤和档位选择](guides/pro.md) |
+| 在 Android 上找不到 Pro 选项？ | [Google Play 订阅与订单核对](guides/google-play-pro.md) |
 | 已有 Plus，升级要补差价吗？ | [剩余天数、当次扣款与续费日](guides/plus-to-pro.md) |
 | 每月多少钱，为什么结账时贵了？ | [订阅价格、币种与税费](guides/pricing.md) |
 | 日常写作、做研究、用 Codex，该选哪档？ | [按任务比较 Plus 和 Pro](guides/plus-vs-pro.md) |
 | 所在地区支持订阅吗？能用银行卡、支付宝或微信吗？ | [核对支持地区和付款方式](guides/payment-methods.md) |
+| 想用 PayPal 或 Apple Pay，应该看哪个付款页面？ | [区分钱包和订阅渠道](guides/paypal-apple-pay.md) |
 | 卡被拒、交易待处理，或已扣款但没开通？ | [按扣款状态排查](guides/payment-failed.md) |
+| iPhone 提示购买未完成、已提交 Apple 审核？ | [核对 Apple 记录与联系支持](guides/apple-review.md) |
 
 ## Plus 和 Pro 每月多少钱？
 
