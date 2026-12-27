@@ -53,6 +53,7 @@ pricing:
   - plus-vs-pro
   - payment-methods
   - plus-to-pro
+  - business-seats
 plus-vs-pro:
   route: /guides/plus-vs-pro.html
   title: ChatGPT Plus 和 Pro 有什么区别？按使用频率和任务选套餐
@@ -62,6 +63,7 @@ plus-vs-pro:
   - plus
   - pro
   - plus-to-pro
+  - business-seats
 payment-failed:
   route: /guides/payment-failed.html
   title: ChatGPT Plus 或 Pro 付款失败怎么办？先分清是否已扣款
@@ -71,6 +73,7 @@ payment-failed:
   - apple-review
   - payment-methods
   - google-play-pro
+  - bank-cards
 payment-methods:
   route: /guides/payment-methods.html
   title: ChatGPT 订阅怎么付款？银行卡、支付宝和微信怎么核实
@@ -80,6 +83,7 @@ payment-methods:
   - paypal-apple-pay
   - payment-failed
   - pricing
+  - bank-cards
 paypal-apple-pay:
   route: /guides/paypal-apple-pay.html
   title: PayPal 和 Apple Pay 能买 ChatGPT Plus 吗？按收款渠道逐项核实
@@ -97,4 +101,22 @@ apple-review:
   related:
   - payment-failed
   - paypal-apple-pay
+  - plus-to-pro
+bank-cards:
+  route: /guides/bank-cards.html
+  title: 国内银行卡能给 ChatGPT 充值吗？银联、Visa 和双币卡怎么判断
+  summary: 国内发行的银联、Visa 或双币信用卡能订阅 ChatGPT 吗？从所在地、发卡地区、卡片网络和银行授权记录分开判断，并附发卡行询问模板。
+  short: 银行卡条件
+  related:
+  - payment-methods
+  - payment-failed
+  - paypal-apple-pay
+business-seats:
+  route: /guides/business-seats.html
+  title: ChatGPT Business 怎么购买？能只买 1 个席位吗？
+  summary: ChatGPT Business 能买 1 席还是至少 2 席？从结账页核对席位下限，用 3 人工作室算例比较 Standard 与 Premium 混合采购，区分月中加人与下期整笔续费。
+  short: Business 席位
+  related:
+  - plus-vs-pro
+  - pricing
   - plus-to-pro

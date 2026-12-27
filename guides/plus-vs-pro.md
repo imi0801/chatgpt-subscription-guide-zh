@@ -57,6 +57,8 @@
 
 如果你已有 Plus 且决定升档，请先核对原订阅平台和账单规则，前往[Plus 升级 Pro 指南](plus-to-pro.md)。
 
+**如果你是在替同事一起采购，先算席位而不是个人账号数量。** 看[Business 最低席位与混合采购示例](business-seats.md)，再把月中补款和下期整期费用分开报预算。
+
 ## 官方参考资料（2026-12-23 核对）
 
 - [ChatGPT 定价页](https://chatgpt.com/zh-Hans-CN/pricing/)

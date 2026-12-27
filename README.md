@@ -21,6 +21,8 @@
 | 每月多少钱，为什么结账时贵了？ | [订阅价格、币种与税费](guides/pricing.md) |
 | 日常写作、做研究、用 Codex，该选哪档？ | [按任务比较 Plus 和 Pro](guides/plus-vs-pro.md) |
 | 所在地区支持订阅吗？能用银行卡、支付宝或微信吗？ | [核对支持地区和付款方式](guides/payment-methods.md) |
+| 国内银行卡、银联、Visa 双币卡能直接付吗？ | [发卡地区与银行验证](guides/bank-cards.md) |
+| 一个人能买 Business 吗？团队怎样混配席位？ | [最低席位与 3 人预算](guides/business-seats.md) |
 | 想用 PayPal 或 Apple Pay，应该看哪个付款页面？ | [区分钱包和订阅渠道](guides/paypal-apple-pay.md) |
 | 卡被拒、交易待处理，或已扣款但没开通？ | [按扣款状态排查](guides/payment-failed.md) |
 | iPhone 提示购买未完成、已提交 Apple 审核？ | [核对 Apple 记录与联系支持](guides/apple-review.md) |

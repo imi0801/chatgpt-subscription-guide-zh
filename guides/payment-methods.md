@@ -18,6 +18,8 @@
 2. 网页端用卡付款时，发卡银行也须位于[支持地区](https://help.openai.com/zh-hans-cn/articles/7232916-why-was-my-credit-card-declined)。卡上有 Visa 或 Mastercard 标识，不等于一定能完成订阅。
 3. 核对渠道与币种匹配：不同国家/地区在网页端与应用商店呈现的币种与支付方式不同，详见 [多币种计费说明](https://help.openai.com/zh-hans-cn/articles/10421635-multicurrency-billing) 与[价格与实付核算指南](pricing.md)。
 
+例如，人在留学地、银行卡却是在国内办的，所在地与发卡地需要分开查。参见[银联、Visa 和双币卡判断表与银行询问模板](bank-cards.md)。
+
 ## 2. 网页、应用商店与常见支付方式怎么逐项核实？
 
 看最终确认页上的收款方，而不是看自己用的是哪台设备：
