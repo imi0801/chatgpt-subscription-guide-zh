@@ -1,14 +1,14 @@
 # Google Play 怎么开通 ChatGPT Pro？Android 购买步骤和找不到 Pro 时的检查方法
 
+**只有 ChatGPT Android 应用提供目标 Pro 档位，并调起 Google Play 订阅确认页，才是通过 Google Play 购买。** 若只看到 Plus，不要先买 Plus 试图解锁 Pro。已有订阅的，先看原平台能否直接升档。
+
 > **[okai66.com｜查看 Pro 100 / 200 / 500 充值价格](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=google-play-pro&utm_content=quote)**
 >
 > 第三方商业推广，非 OpenAI 官方。请核对档位、服务周期与续费条件，不要分享密码、验证码或登录会话。已有有效订阅的请先查原渠道，避免重复购买。
 
 [返回首页](../README.md)
 
-**只有 ChatGPT Android 应用提供目标 Pro 档位，并调起 Google Play 订阅确认页，才是通过 Google Play 购买。** 若只看到 Plus，不要先买 Plus 试图解锁 Pro。已有订阅的，先看原平台能否直接升档。
-
-> 核对日期：2026-12-24。还不确定自己该选 Plus 还是 Pro 100 / 200 / 500，可以先看[Pro 开通与档位说明](pro.md)和[订阅价格与税费核算](pricing.md)。
+> 核对日期：2026-12-27。还不确定自己该选 Plus 还是 Pro 100 / 200 / 500，可以先看[Pro 开通与档位说明](pro.md)和[订阅价格与税费核算](pricing.md)。
 
 ## 1. 动手前先查现有订阅：别把跨渠道重买当成升级
 
@@ -27,6 +27,14 @@
 ## 2. 在 Android App 里怎么辨认购买面板和收款主体？
 
 用准备开通的账号进入 ChatGPT Android 应用，切到个人工作空间，打开个人资料菜单或设置中的「升级」选项。选择需要的 Pro 档位后，先看弹出的结算页由谁提供。没看到目标选项时，直接看第 4 节。
+
+**先看确认面板，再决定是否付款。** 下图是 Google 官方文档中的 Android 订阅界面（2026-12-27 核对），示例应用为 MyPhotoApp，并非 ChatGPT Pro 实购凭证。图中金额和试用天数不能套用到 ChatGPT。
+
+<img src="https://developer.android.com/static/images/google/play/billing/purchase-screen.png?hl=zh-cn" alt="Google Play 订阅示例：面板显示应用、优惠期、续订金额、支付方式和订阅按钮" width="300" loading="lazy" referrerpolicy="no-referrer">
+
+原图：[Android Developers，Google Play 购买界面图 1](https://developer.android.com/google/play/billing/integrate?hl=zh-cn#launch)，Android Open Source Project 提供，未修改。[许可与署名](https://developer.android.com/license) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)。
+
+把图中三处换成你自己的信息核实：**应用与档位**是不是要买的 ChatGPT Pro，**首期与后续价格**是不是同一笔金额，**付款方式**属于哪个 Google 账号。没有 Pro 选项时先查第 4 节；已经扣款却没生效时直接看第 5 节。
 
 | 界面特征 | 实际收款渠道 | 后续管理与取消位置 |
 |---|---|---|

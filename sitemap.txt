@@ -1,0 +1,6 @@
+---
+layout: null
+sitemap: false
+---
+{% for doc in site.data.articles %}{{ doc[1].route | absolute_url }}
+{% endfor -%}

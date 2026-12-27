@@ -1,12 +1,12 @@
 # PayPal 和 Apple Pay 能买 ChatGPT Plus 吗？按收款渠道逐项核实
 
+**网页结账页显示 PayPal 或 Apple Pay 才能在那笔订单里选用；走应用商店时，改查商店账号的付款选项。** 钱包里已经有一张卡，不代表 ChatGPT 网页或应用内购买就会接受它。先看收款方，再决定去哪里核实。
+
 > **[okai66.com｜查看 ChatGPT Plus 充值价格](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=paypal-apple-pay&utm_content=quote)**
 >
 > 第三方商业推广，非 OpenAI 官方。商家收银台接受的付款方式不代表 ChatGPT 官网、Apple 或 Google Play 支持，也不改变服务地区限制。不要分享密码、验证码或登录会话。
 
 [返回首页](../README.md)
-
-**网页结账页显示 PayPal 或 Apple Pay 才能在那笔订单里选用；走应用商店时，改查商店账号的付款选项。** 钱包里已经有一张卡，不代表 ChatGPT 网页或应用内购买就会接受它。先看收款方，再决定去哪里核实。
 
 > 核对日期：2026-12-24。动手前先确认所在国家/地区受支持，规则见[支持地区与付款方式核对](payment-methods.md)；如果已经试扣并遇到报错或扣款提醒，不要换个钱包再试一次，先看[付款失败与已扣款排查](payment-failed.md)。
 

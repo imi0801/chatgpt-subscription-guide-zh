@@ -1,12 +1,12 @@
 # ChatGPT 订阅多少钱一个月？Plus、Pro 价格和实付金额怎么比
 
+按 OpenAI 官方美国月度标价，**ChatGPT Plus 为 20 美元/月，Pro 100、Pro 200、Pro 500 分别为 100、200、500 美元/月**，这 4 档目前均按月订阅。不过你结账时看到的实际金额，往往不等于美元标价直接乘以汇率，最终要以支付确认页显示的币种、本地化定价和税费为准。
+
 > **[okai66.com｜查看 Plus / Pro 人民币报价](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=pricing&utm_content=quote)**
 >
 > 第三方商业推广，非 OpenAI 官方。比较同一档位、同一周期的总价，另核对开票费和续费条件。不要提交密码、验证码或登录会话。
 
 [返回首页](../README.md)
-
-按 OpenAI 官方美国月度标价，**ChatGPT Plus 为 20 美元/月，Pro 100、Pro 200、Pro 500 分别为 100、200、500 美元/月**，这 4 档目前均按月订阅。不过你结账时看到的实际金额，往往不等于美元标价直接乘以汇率，最终要以支付确认页显示的币种、本地化定价和税费为准。
 
 > 核对日期：2026-12-23。如果你已经确定预算、想知道按用途该怎么选，请看[Plus 和 Pro 的区别](plus-vs-pro.md)。
 

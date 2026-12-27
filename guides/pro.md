@@ -1,12 +1,12 @@
 # ChatGPT Pro 怎么开通？先查可选档位，再确认订阅
 
+**动手前先确认一件事：你现在是不是已经有有效的 ChatGPT Plus？** 如果已有 Plus，不要去别的平台新买一份 Pro，请直接看[Plus 升级 Pro 指南](plus-to-pro.md)核对原订阅渠道和升档账单。如果你的免费账号在升级菜单中能选择 Pro，就可以直接开通，不必先买 Plus。
+
 > **[okai66.com｜查看 Pro 100 / 200 / 500 充值价格](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=pro&utm_content=quote)**
 >
 > 第三方商业推广，非 OpenAI 官方。请核对档位和服务周期。不要分享密码、验证码或登录会话。
 
 [返回首页](../README.md)
-
-**动手前先确认一件事：你现在是不是已经有有效的 ChatGPT Plus？** 如果已有 Plus，不要去别的平台新买一份 Pro，请直接看[Plus 升级 Pro 指南](plus-to-pro.md)核对原订阅渠道和升档账单。如果你的免费账号在升级菜单中能选择 Pro，就可以直接开通，不必先买 Plus。
 
 > 核对日期：2026-12-23。还在犹豫该选 Plus 还是 Pro，可以先读[按使用频率对比 Plus 和 Pro](plus-vs-pro.md)。
 

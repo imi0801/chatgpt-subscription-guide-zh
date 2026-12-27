@@ -1,12 +1,12 @@
 # 提示“ChatGPT Pro 购买未完成提交至 Apple 支持以供审核”怎么办？
 
+在 iPhone 或 iPad 上看到 **“ChatGPT Pro 购买未完成提交至 Apple 支持以供审核”** 或类似提示，**先查 Apple 购买记录、收据和订阅状态，不要换到网页重买**。这是用户看到的提示，不是原因诊断。仅凭这行字无法判断为什么未完成、是否最终扣款，或需要等多久。
+
 > **[okai66.com｜查询已付款的 OKAI66 订单](https://okai66.com/order?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=apple-review&utm_content=order_lookup)**
 >
 > 第三方查单入口，非 OpenAI 官方。仅适用于在 OKAI66 下单的用户。Apple App Store 的扣款与审核问题请回 Apple 官方入口核对，不要重复付款。
 
 [返回首页](../README.md)
-
-在 iPhone 或 iPad 上看到 **“ChatGPT Pro 购买未完成提交至 Apple 支持以供审核”** 或类似提示，**先查 Apple 购买记录、收据和订阅状态，不要换到网页重买**。这是用户看到的提示，不是原因诊断。仅凭这行字无法判断为什么未完成、是否最终扣款，或需要等多久。
 
 > 核对日期：2026-12-24。本页聚焦 Apple App Store 购买审核分流；如果遇到的是网页端或发卡行拒付，请看[付款失败与已扣款排查](payment-failed.md)。
 

@@ -1,0 +1,10 @@
+<section class="aid" aria-label="升级实付试算" hidden>
+  <header>确认页上，今天扣多少？</header>
+  <div class="fields">
+    <label>新档本次金额<input type="number" value="100" step="0.01" min="0" max="9999999" inputmode="decimal"></label>
+    <label>明确列出的抵扣<input type="number" value="8" step="0.01" min="0" max="9999999" inputmode="decimal"></label>
+    <label>另计税费<input type="number" value="2" step="0.01" min="0" max="9999999" inputmode="decimal"></label>
+  </div>
+  <output aria-live="polite"></output>
+  <small>用同一币种填写。已含税就把税费填 0；没有明确抵扣时填 0，不根据剩余天数自行估算。只在本机试算，不代表实际扣款。</small>
+</section>

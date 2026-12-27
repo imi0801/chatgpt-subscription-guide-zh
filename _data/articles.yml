@@ -1,0 +1,100 @@
+home:
+  route: /
+  title: ChatGPT 订阅指南：Plus 怎么开通，Pro 怎么选，已有 Plus 怎么升级？
+  summary: 先确认是首次订阅、从 Plus 升到 Pro，还是扣款后没生效。按实际购买渠道查找价格、续费日、付款条件和排查步骤。
+  short: 订阅指南
+  related:
+  - plus-to-pro
+  - google-play-pro
+  - payment-failed
+plus-to-pro:
+  route: /guides/plus-to-pro.html
+  title: ChatGPT Plus 升级 Pro 要补差价吗？原订阅和续费日怎么看
+  summary: ChatGPT Plus 升级 Pro 今天要付多少？对照两种结算示例，输入确认页上的金额、抵扣和税费，核对本次实付和下个账期。
+  short: 升级差价
+  related:
+  - google-play-pro
+  - pricing
+  - payment-failed
+  tool: true
+google-play-pro:
+  route: /guides/google-play-pro.html
+  title: Google Play 怎么开通 ChatGPT Pro？Android 购买步骤和找不到 Pro 时的检查方法
+  summary: Android 上能否通过 Google Play 买 ChatGPT Pro？对照官方订阅界面，分别排查没有 Pro 选项、跳到网页付款和扣款后没生效。
+  short: 安卓订阅
+  related:
+  - plus-to-pro
+  - payment-failed
+  - pro
+plus:
+  route: /guides/plus.html
+  title: ChatGPT Plus 怎么开通？从选择套餐到确认订阅生效
+  summary: 第一次订阅 ChatGPT Plus，先确认账号、可用地区与收款渠道，再核对月费、付款收据、权益是否生效和下次续费日。
+  short: 开通 Plus
+  related:
+  - pricing
+  - payment-methods
+  - payment-failed
+pro:
+  route: /guides/pro.html
+  title: ChatGPT Pro 怎么开通？先查可选档位，再确认订阅
+  summary: 按个人账号里开放的选项选择 ChatGPT Pro 档位，区分已有 Plus 升级与第一次订阅，付款后核对额度、账单和到期日。
+  short: 开通 Pro
+  related:
+  - plus-vs-pro
+  - plus-to-pro
+  - google-play-pro
+pricing:
+  route: /guides/pricing.html
+  title: ChatGPT 订阅多少钱一个月？Plus、Pro 价格和实付金额怎么比
+  summary: Plus 与 Pro 各档月费如何比较？把币种、税费、商店定价和汇率放在相同周期内核对，分清官方标价和第三方报价。
+  short: 订阅价格
+  related:
+  - plus-vs-pro
+  - payment-methods
+  - plus-to-pro
+plus-vs-pro:
+  route: /guides/plus-vs-pro.html
+  title: ChatGPT Plus 和 Pro 有什么区别？按使用频率和任务选套餐
+  summary: 对照写作、研究和编程场景评估 Plus 与 Pro。先记录遇到的限制、等待时间和任务频率，再看是否值得升级。
+  short: 套餐对比
+  related:
+  - plus
+  - pro
+  - plus-to-pro
+payment-failed:
+  route: /guides/payment-failed.html
+  title: ChatGPT Plus 或 Pro 付款失败怎么办？先分清是否已扣款
+  summary: 付款被拒、银行显示待处理和扣款后仍是免费版要分别排查。按网页、Apple 或 Google Play 收据定位原订单，避免重复支付。
+  short: 付款失败
+  related:
+  - apple-review
+  - payment-methods
+  - google-play-pro
+payment-methods:
+  route: /guides/payment-methods.html
+  title: ChatGPT 订阅怎么付款？银行卡、支付宝和微信怎么核实
+  summary: 订阅 ChatGPT 前怎样判断能用哪种卡、是否支持支付宝或微信？查看地区要求和实际结账页，区分官方收款与商家订单。
+  short: 付款渠道
+  related:
+  - paypal-apple-pay
+  - payment-failed
+  - pricing
+paypal-apple-pay:
+  route: /guides/paypal-apple-pay.html
+  title: PayPal 和 Apple Pay 能买 ChatGPT Plus 吗？按收款渠道逐项核实
+  summary: PayPal、Apple Pay 与 Apple 账户余额不是一个入口。根据网页、App Store、Google Play 结账页核对可用方式和收款方。
+  short: 钱包支付
+  related:
+  - payment-methods
+  - apple-review
+  - payment-failed
+apple-review:
+  route: /guides/apple-review.html
+  title: 提示“ChatGPT Pro 购买未完成提交至 Apple 支持以供审核”怎么办？
+  summary: 遇到购买未完成、提交至 Apple 支持审核的提示，先查原订单和银行状态，再判断是否需要联系 Apple，避免重复订阅。
+  short: Apple 审核
+  related:
+  - payment-failed
+  - paypal-apple-pay
+  - plus-to-pro

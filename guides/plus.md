@@ -1,12 +1,12 @@
 # ChatGPT Plus 怎么开通？从选择套餐到确认订阅生效
 
+第一次开通 ChatGPT Plus，登录 [ChatGPT 网页版](https://chatgpt.com/)，点个人资料图标，选「升级套餐」，再选「获取 Plus」。付款前确认**登录账号、扣款渠道和结账总价**。如果此前已经付过钱但界面没变，请先到[付款失败与已扣款排查](payment-failed.md)核对原订单，不要再买一次。
+
 > **[okai66.com｜查看 ChatGPT Plus 充值价格](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=plus&utm_content=quote)**
 >
 > 第三方商业推广，非 OpenAI 官方。比较月费、服务周期和续费条件。不要分享密码、验证码或登录会话。
 
 [返回首页](../README.md)
-
-第一次开通 ChatGPT Plus，登录 [ChatGPT 网页版](https://chatgpt.com/)，点个人资料图标，选「升级套餐」，再选「获取 Plus」。付款前确认**登录账号、扣款渠道和结账总价**。如果此前已经付过钱但界面没变，请先到[付款失败与已扣款排查](payment-failed.md)核对原订单，不要再买一次。
 
 > 核对日期：2026-12-23。本页适用于当前无有效订阅的新购用户；已有 Plus 想升级请直接看[Plus 升级 Pro 说明](plus-to-pro.md)。
 

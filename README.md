@@ -1,12 +1,12 @@
 # ChatGPT 订阅指南：Plus 怎么开通，Pro 怎么选，已有 Plus 怎么升级？
 
-> **[okai66.com｜查看 ChatGPT Plus / Pro 充值价格](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=home&utm_content=quote)**　·　[查询 OKAI66 原订单](https://okai66.com/order?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=home&utm_content=order_lookup)
->
-> 第三方商业推广，非 OpenAI 官方。商家支持支付宝、微信付款，具体费用以商家页面为准。
-
 第一次买，可以先看[开通 Plus](guides/plus.md) 或[直接开通 Pro](guides/pro.md)。已经有 Plus？先查原订阅，再看[升级 Pro 今天要付多少](guides/plus-to-pro.md)。
 
 **收到扣款提醒，账号却还是 Free？** 请先[核对原订单](guides/payment-failed.md)，不要换个平台再买一次。
+
+> **[okai66.com｜查看 ChatGPT Plus / Pro 充值价格](https://okai66.com/plus-price?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=home&utm_content=quote)**　·　[查询 OKAI66 原订单](https://okai66.com/order?utm_source=imi0801-subscription-guide-zh&utm_medium=referral&utm_campaign=home&utm_content=order_lookup)
+>
+> 第三方商业推广，非 OpenAI 官方。商家支持支付宝、微信付款，具体费用以商家页面为准。
 
 > 最近核对日期：2026-12-23。本指南依据 OpenAI 官方帮助中心与定价页整理，实际可用档位、结账币种与税费以账号下单确认页为准。
 

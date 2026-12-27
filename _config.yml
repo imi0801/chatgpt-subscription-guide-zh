@@ -1,2 +1,19 @@
+title: ChatGPT 订阅指南
+lang: zh-CN
+url: https://imi0801.github.io
+baseurl: /chatgpt-subscription-guide-zh
+repository: imi0801/chatgpt-subscription-guide-zh
+picks: [plus-to-pro, google-play-pro, payment-failed]
 plugins:
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
   - jekyll-sitemap
+titles_from_headings:
+  strip_title: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

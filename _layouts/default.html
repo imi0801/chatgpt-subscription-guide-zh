@@ -1,0 +1,53 @@
+<!doctype html>
+{% assign route = page.url | replace: 'index.html', '' %}
+{% assign key = route | split: '/' | last | remove: '.html' %}
+{% if route == '/' or page.name == 'README.md' %}{% assign key = 'home' %}{% assign route = '/' %}{% endif %}
+{% assign entry = site.data.articles[key] %}
+{% assign canonical = route | absolute_url %}
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ entry.title | escape }}</title>
+<meta name="description" content="{{ entry.summary | escape }}">
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:type" content="{% if key == 'home' %}website{% else %}article{% endif %}">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:title" content="{{ entry.title | escape }}">
+<meta property="og:description" content="{{ entry.summary | escape }}">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+{% if entry.tool %}<script defer src="{{ '/assets/check.js' | relative_url }}"></script>{% endif %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"{% if key == 'home' %}CollectionPage{% else %}Article{% endif %}","url":{{ canonical | jsonify }},"headline":{{ entry.title | jsonify }},"description":{{ entry.summary | jsonify }},"inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":{{ site.title | jsonify }},"url":{{ '/' | absolute_url | jsonify }}}}
+</script>
+</head>
+<body id="top">
+<a class="skip" href="#read">跳到正文</a>
+<header class="mast">
+  <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav aria-label="重点问题">{% for slug in site.picks %}
+    <a href="{{ site.data.articles[slug].route | relative_url }}">{{ site.data.articles[slug].short }}</a>
+  {% endfor %}</nav>
+</header>
+<main id="read">
+<article>
+  {% assign article_html = content | replace: '<a href="https://okai66.com/', '<a rel="sponsored noopener" href="https://okai66.com/' | replace: '<table>', '<div class="scroll" tabindex="0" role="region" aria-label="对照表，可横向滚动"><table>' | replace: '</table>', '</table></div>' %}
+  {% if entry.tool %}
+    {% capture widget %}{% include check.html %}{% endcapture %}
+    {{ article_html | replace: '<!-- page-tool -->', widget }}
+  {% else %}
+    {{ article_html }}
+  {% endif %}
+</article>
+<nav class="more" aria-label="相关问题">
+  <strong>继续查阅</strong>
+  {% for slug in entry.related %}{% assign item = site.data.articles[slug] %}
+    <a href="{{ item.route | relative_url }}">{{ item.title }} <span aria-hidden="true">→</span></a>
+  {% endfor %}
+</nav>
+</main>
+<footer><span>非官方中文指南 · <a href="https://github.com/{{ site.repository }}">查看修订记录</a></span><a href="#top">回到顶部 ↑</a></footer>
+</body>
+</html>
